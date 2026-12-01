@@ -1,4 +1,5 @@
 [tools]
+jq = "1.8.2"
 just = "1.59.0"
 
 # Link each skill directory, matching the folded layout Stow used to create.
