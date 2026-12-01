@@ -1,0 +1,11 @@
+[tools]
+just = "1.59.0"
+
+# Link each skill directory, matching the folded layout Stow used to create.
+[dotfiles]
+"~/.agents/skills/daily-digest" = "skills/daily-digest"
+"~/.agents/skills/daily-note" = "skills/daily-note"
+"~/.agents/skills/github" = "skills/github"
+"~/.claude/skills/daily-digest" = "skills/daily-digest"
+"~/.claude/skills/daily-note" = "skills/daily-note"
+"~/.claude/skills/github" = "skills/github"
