@@ -1,7 +1,7 @@
 set shell := ["bash", "-uc"]
 
 # Targets declared in this repository's mise.toml, so recipes leave dotfiles from other configs alone.
-targets := "$(mise dotfiles status --json | jq -r --arg root \"$PWD\" '.files[] | select(.origin.config_root == $root) | .target')"
+targets := "$(mise dotfiles status --json | jq -r --arg config \"$PWD/mise.toml\" '.files[] | select(.origin.config == $config) | .target')"
 
 default:
     just --list
