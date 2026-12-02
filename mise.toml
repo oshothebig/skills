@@ -1,0 +1,11 @@
+[tools]
+jq = "1.8.2"
+just = "1.59.0"
+
+[dotfiles]
+"~/.agents/skills/daily-digest" = "skills/daily-digest"
+"~/.agents/skills/daily-note" = "skills/daily-note"
+"~/.agents/skills/github" = "skills/github"
+"~/.claude/skills/daily-digest" = "skills/daily-digest"
+"~/.claude/skills/daily-note" = "skills/daily-note"
+"~/.claude/skills/github" = "skills/github"
