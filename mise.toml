@@ -2,7 +2,6 @@
 jq = "1.8.2"
 just = "1.59.0"
 
-# Link each skill directory as a whole, so files added to a skill need no re-apply.
 [dotfiles]
 "~/.agents/skills/daily-digest" = "skills/daily-digest"
 "~/.agents/skills/daily-note" = "skills/daily-note"
